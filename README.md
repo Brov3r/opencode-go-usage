@@ -19,17 +19,36 @@ This plugin is based on [opencode-go-usage-limits](https://github.com/987poiuytr
 
 You need OpenCode V2 and a workspace with an active Go subscription. Tested with OpenCode 2.5.1.
 
-1. Clone or download this repository to `~/.config/opencode/opencode-go-usage`.
-2. Add `./opencode-go-usage` to `plugins` in `~/.config/opencode/cli.json`, replacing any previous Go limits entry.
+### 🚀 Install from npm
+
+If you already use a local copy or another Go limits plugin, remove its configuration entry first to avoid duplicate panels. Then run:
+
+```sh
+opencode plugin add @brov3r/opencode-go-usage@latest
+```
+
+OpenCode installs the [npm package](https://www.npmjs.com/package/@brov3r/opencode-go-usage) globally and keeps it up to date. To pin a release, replace `@latest` with `@0.1.0`.
+
+If npm returns `404` for the package archive, install the same release directly from its GitHub tag instead:
+
+```sh
+opencode plugin add "github:Brov3r/opencode-go-usage#v0.1.0"
+```
+
+### ⚙️ Manual configuration
+
+Instead of running the command, add the package to the existing `plugins` array in `~/.config/opencode/cli.json`. This plugin runs only in the terminal.
 
 ```json
 {
   "$schema": "https://opencode.ai/v2/cli.json",
-  "plugins": ["./opencode-go-usage"]
+  "plugins": ["@brov3r/opencode-go-usage@latest"]
 }
 ```
 
-Open a session with the sidebar visible. OpenCode loads the JavaScript directly. No build or separate API key is required.
+For a local installation, clone this repository to `~/.config/opencode/opencode-go-usage` and use `"./opencode-go-usage"` in place of the npm package name.
+
+Open a session with the sidebar visible. No separate API key is required.
 
 ## 📊 Reading the panel
 
