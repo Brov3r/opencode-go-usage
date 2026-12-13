@@ -1,0 +1,27 @@
+{
+  "name": "@brov3r/opencode-go-usage",
+  "version": "0.1.0",
+  "description": "OpenCode Go usage, reset countdowns and spending pace in the OpenCode V2 sidebar.",
+  "author": "Brov3r",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Brov3r/opencode-go-usage.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "files": [
+    "src/",
+    "assets/preview.png",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "type": "module",
+  "exports": {
+    "./tui": "./src/tui.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
